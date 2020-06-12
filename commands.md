@@ -1,6 +1,7 @@
 # Commands
 
 ## Implemented
+* [player_setrelation](command-player_setrelation)
 * [player_setclass](command-player_setclass)
 * [player_setgender](command-player_setgender)
 
