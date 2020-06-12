@@ -1,8 +1,6 @@
 # Command player_rank
 This [command](commands) needs sv_cheats to be active.  
-The result will be that you will get the same relationship to all NPCs as the class given as a parameter. Your allies will get a similar (but not the same) relationship as well.
+The result will be that you will see a list of your current rank, memory and credits
 
 ## usage
-player_
-
-### 
+player_rank
