@@ -1,5 +1,5 @@
 # player_setclass
-This command needs sv_cheats to be active. The result will be that you will get assigned a class. This modifies the AI-relationships, health and third person model
+This [command](commands) needs sv_cheats to be active. The result will be that you will get assigned a class. This modifies the AI-relationships, health and third person model
 
 ## usage
 player_setclass <PLAYER_CLASS>
