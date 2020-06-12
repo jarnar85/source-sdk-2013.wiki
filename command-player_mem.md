@@ -1,4 +1,4 @@
-# Command player_bodygroup
+# Command player_mem
 This [command](commands) needs sv_cheats to be active.  
 Adds one memory replacement to the player stats
 
