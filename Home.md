@@ -4,4 +4,4 @@ This wiki is supposed to list new/changed features of this modified version of t
 
 [Commands](commands)
 
-[Props] (props)
+[Props](props)
