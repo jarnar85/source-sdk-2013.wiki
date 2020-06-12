@@ -1,14 +1,14 @@
 # Commands
 
 ## Implemented
-* [player_setclass](commands/player_setclass)
-* [player_setgender](commands/player_setgender)
+* [player_setclass](command-player_setclass)
+* [player_setgender](command-player_setgender)
 
 ## Experimental
-* [player_rank](commands/player_rank)
-* [player_bodygroup](commands/player_bodygroup)
+* [player_rank](command-player_rank)
+* [player_bodygroup](command-player_bodygroup)
 
 
 ## In development
-* [player_mem](commands/player_mem)
-* [player_soda](commands/player_soda)
+* [player_mem](command-player_mem)
+* [player_soda](command-player_soda)
