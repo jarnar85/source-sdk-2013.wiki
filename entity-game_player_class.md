@@ -1,4 +1,4 @@
-This entity makes it possible to change the player class depending on a trigger.
+This [entity](entities) makes it possible to change the player class depending on a trigger.
 
 ## Options
 target
