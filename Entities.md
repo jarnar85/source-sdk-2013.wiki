@@ -1,3 +1,5 @@
+This is a list of added/modified entities to be used in hammer.
+
 ## Implemented
 
 
