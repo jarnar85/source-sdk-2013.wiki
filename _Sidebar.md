@@ -1,5 +1,3 @@
-[Home]()
-***
-[Commands](commands)
-***
-[Entities](entities)
+*[Home](/)
+*[Commands](commands)
+*[Entities](entities)
