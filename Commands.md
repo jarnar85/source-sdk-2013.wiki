@@ -1,4 +1,4 @@
-This is a list of added commands. 
+This is a list of added commands.  
 Most commands need sv_cheats to be active.
 
 ## Implemented
