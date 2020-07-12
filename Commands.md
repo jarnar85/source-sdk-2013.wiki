@@ -1,3 +1,6 @@
+This is a list of added commands. 
+Most commands need sv_cheats to be active.
+
 ## Implemented
 * [player_setrelation](command-player_setrelation)
 * [player_setclass](command-player_setclass)
